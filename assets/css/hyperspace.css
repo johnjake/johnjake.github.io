@@ -571,7 +571,7 @@ h2 {
   margin-top: 2rem;
 }
 
-.featured-experience {
+.experience-card.featured-experience {
   display: block;
   grid-column: 1 / -1;
 }
